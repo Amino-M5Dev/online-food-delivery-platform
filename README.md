@@ -70,7 +70,7 @@ This project is a relational database for an online food delivery platform. Cust
 
 | File | Content |
 | --- | --- |
-| `database/er_diagram,png` | Entity Relationship Diagram (ERD): visual representation of the 7 database tables, their attributes, primary keys, foreign keys and relationships |
+| `diagrams/er_diagram,png` | Entity Relationship Diagram (ERD): visual representation of the 7 database tables, their attributes, primary keys, foreign keys and relationships |
 
 ## SQL Scripts
 
