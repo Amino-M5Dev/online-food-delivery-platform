@@ -12,11 +12,11 @@ This project is a relational database for an online food delivery platform. Cust
 
 | Member | Name | Student Number | Responsibilities |
 | --- | --- | --- | --- |
-| Member 1 | Derick Matsenguane | 22302538 | Database design: ER diagram, relational model, keys, constraints, DDL, and SQL Queries Q1–Q3. |
-| Member 2 | Oni Olorunfemi Emmanuel | 22210730 | Sample data, INSERT / UPDATE / DELETE, data checks |
-| Member 3 | Marvelous Macuacua | 22327422 | SQL Queries Q7–Q9, Advanced SQL: joins, subqueries, GROUP BY, HAVING |
-| Member 4 | Aminuddin Muhamad | 22416319 | SQL Queries Q10–Q12, SQL functions (character, date, numeric, advanced) and query testing. |
-| Member 5 | Kailanny Fauzia | 22328041 | SQL Queries Q13–Q15, Introduction, assumptions, documentation, README, screenshots |
+| Member 1 | Derick Matsenguane | 22302538 | Designed the database architecture, ER diagram and relational model. Defined primary keys, foreign keys, constraints and default values, and wrote the DDL script (01_schema.sql), and SQL Queries Q1–Q3. |
+| Member 2 | Oni Olorunfemi Emmanuel | 22210730 | Created the sample data and wrote the INSERT, UPDATE and DELETE statements (02_data.sql). Checked that the data respects all foreign keys, and SQL Queries Q4-Q6. |
+| Member 3 | Marvelous Macuacua | 22327422 | SQL Queries Q7–Q9, AWrote the complex queries with joins, subqueries, GROUP BY, HAVING and aggregate functions. |
+| Member 4 | Aminuddin Muhamad | 22416319 | SQL Queries Q10–Q12, Wrote the queries with character, date, numeric and advanced functions. Tested and validated all queries and constraints in Supabase. |
+| Member 5 | Kailanny Fauzia | 22328041 | SQL Queries Q13–Q15, Wrote the introduction and assumptions, the README.md and the report structure. Organised the screenshots and wrote three basic queries. |
 
 ## Objectives
 
@@ -70,7 +70,7 @@ This project is a relational database for an online food delivery platform. Cust
 
 | File | Content |
 | --- | --- |
-| `database/er_diagram,png` | Entity Relationship Diagram (ERD): visual representation of the 7 database tables, their attributes, primary keys, foreign keys and relationships |
+| `diagrams/er_diagram,png` | Entity Relationship Diagram (ERD): visual representation of the 7 database tables, their attributes, primary keys, foreign keys and relationships |
 
 ## SQL Scripts
 
