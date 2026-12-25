@@ -124,8 +124,8 @@ online-food-delivery-platform/
 │   ├── dml/
 │   └── queries/
 ├── report/
-│   ├── project_report.pdf
-│   └── project_report.docx
+│   ├── Online_Food_Delivery_Report.pdf
+│   └── Online_Food_Delivery_Report.docx
 ├── presentation/
-│   └── Food_Delivery_Presentation.pptx
+│   └── Online Food Delivery Presentation.pptx
 ```
